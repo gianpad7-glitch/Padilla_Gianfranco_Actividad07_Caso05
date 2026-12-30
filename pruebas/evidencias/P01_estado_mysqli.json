@@ -1,0 +1,210 @@
+{
+    "base": "renovaciones_gianfranco_pruebas",
+    "suscripciones": [
+        {
+            "id": "8",
+            "sede_id": "1",
+            "plan": "Lectura",
+            "saldo": "1",
+            "vigencia": "22",
+            "version": "2"
+        },
+        {
+            "id": "18",
+            "sede_id": "2",
+            "plan": "Lectura",
+            "saldo": "0",
+            "vigencia": "0",
+            "version": "1"
+        }
+    ],
+    "solicitudes": [
+        {
+            "id": "1",
+            "suscripcion_id": "8",
+            "autor_id": "1",
+            "estado": "Confirmada",
+            "version": "2"
+        },
+        {
+            "id": "2",
+            "suscripcion_id": "18",
+            "autor_id": "5",
+            "estado": "En revisión",
+            "version": "1"
+        }
+    ],
+    "revisiones": [
+        {
+            "solicitud_id": "1",
+            "version": "1",
+            "version_origen": "1",
+            "recibo": "R8",
+            "compra": "14",
+            "origen": "Renovación de prueba para la sede Centro."
+        },
+        {
+            "solicitud_id": "2",
+            "version": "1",
+            "version_origen": "1",
+            "recibo": "SUR18",
+            "compra": "2",
+            "origen": "Solicitud de control para la sede Sur."
+        }
+    ],
+    "resultados": [
+        {
+            "id": "1",
+            "solicitud_id": "1",
+            "version_revision": "1",
+            "suscripcion_id": "8",
+            "sede_id": "1",
+            "cuenta_id": "2",
+            "plan": "Lectura",
+            "recibo": "R8",
+            "saldo_anterior": "5",
+            "compra": "14",
+            "bonos": "3",
+            "saldo_final": "1",
+            "otorgados": "17",
+            "vigencia_anterior": "5",
+            "vigencia_final": "22",
+            "nota": "",
+            "fecha": "2026-12-29 10:00:00"
+        }
+    ],
+    "periodos": [
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "6",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "7",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "8",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "9",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "10",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "11",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "12",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "13",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "14",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "15",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "16",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "17",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "18",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "19",
+            "tipo": "Pagado"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "20",
+            "tipo": "Gratuito"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "21",
+            "tipo": "Gratuito"
+        },
+        {
+            "resultado_id": "1",
+            "suscripcion_id": "8",
+            "periodo_numero": "22",
+            "tipo": "Gratuito"
+        }
+    ],
+    "confirmaciones": [
+        {
+            "cuenta_id": "2",
+            "solicitud_id": "1",
+            "resultado_id": "1"
+        }
+    ],
+    "historial": [
+        {
+            "solicitud_id": "1",
+            "usuario": "operador_centro",
+            "fecha": "2026-12-29 09:55:00",
+            "accion": "Enviada a revisión",
+            "detalle": "R8"
+        },
+        {
+            "solicitud_id": "2",
+            "usuario": "operador_sur",
+            "fecha": "2026-12-29 09:55:00",
+            "accion": "Enviada a revisión",
+            "detalle": "SUR18"
+        },
+        {
+            "solicitud_id": "1",
+            "usuario": "supervisor_centro",
+            "fecha": "2026-12-29 10:00:00",
+            "accion": "Renovación confirmada",
+            "detalle": "R8"
+        }
+    ]
+}
