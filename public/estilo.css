@@ -1,0 +1,22 @@
+:root { color-scheme:light; color:#162a43; background:#eff3f8; font-family:system-ui,sans-serif }
+* { box-sizing:border-box }
+body { margin:0 }
+header { background:#192f4d; color:white }
+nav { max-width:1080px; margin:auto; display:flex; align-items:center; flex-wrap:wrap; gap:1rem; padding:.9rem 1.2rem }
+nav a { margin-right:auto; color:white; font-weight:750; text-decoration:none }
+main { max-width:1080px; margin:1.8rem auto; padding:0 1.2rem }
+h1 { font-size:clamp(1.8rem,5vw,2.4rem); letter-spacing:-.03em }
+h2 { font-size:1.25rem; margin-top:.2rem }
+a { color:#15528f }
+.tarjeta { background:white; border:1px solid #cbd7e4; border-radius:12px; padding:1rem; margin:1rem 0; overflow:auto }
+.comprobante { border-color:#90bdb3; background:#eef8f4 }
+.error { border:1px solid #e5b1aa; background:#fcf0ee; padding:1rem; border-radius:8px }
+table { width:100%; border-collapse:collapse; text-align:left }
+th,td { padding:.55rem; border-bottom:1px solid #d8e2ed }
+th { background:#e8eff8 }
+label { display:inline-flex; gap:.22rem; flex-direction:column; margin:.45rem .55rem .45rem 0 }
+.ingreso { max-width:520px }
+.ingreso label { display:flex }
+input,textarea,button { font:inherit; border:1px solid #849abc; padding:.5rem; border-radius:6px }
+button { background:#255a88; color:white; cursor:pointer }
+summary { cursor:pointer }

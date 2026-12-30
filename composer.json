@@ -1,0 +1,8 @@
+{
+  "name": "gianfranco-padilla/renovacion-suscripciones",
+  "description": "Actividad 07, caso 05",
+  "type": "project",
+  "license": "proprietary",
+  "require": {"php": ">=8.1", "ext-pdo": "*", "ext-pdo_mysql": "*", "ext-mysqli": "*"},
+  "autoload": {"psr-4": {"Taller\\": "src/"}}
+}
