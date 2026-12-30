@@ -33,7 +33,7 @@ Requiere PHP 8.1 o superior con PDO MySQL y MySQLi, Composer y MySQL 8 o MariaDB
    php -S 127.0.0.1:8075 -t public
    ```
 
-   Abre [el portal local](http://127.0.0.1:8075/). Para P08 usa Apache de Laragon si quieres ejecutar ambas peticiones simultáneamente. La guía detalla cómo preparar el acceso.
+   Abre [el portal local](http://127.0.0.1:8075/). Para P08 usa Apache de Laragon si quieres ejecutar ambas peticiones simultáneamente.
 
 | Sede | Operación | Supervisión | Auditoría |
 |---|---|---|---|
@@ -44,4 +44,4 @@ La contraseña ficticia de todas las cuentas es `TallerDemo06!`.
 
 ## Pruebas y entrega
 
-Abre [Guia_Pruebas_Actividad07_Caso05.md](Guia_Pruebas_Actividad07_Caso05.md). Guarda tus propias capturas y salidas en `pruebas/evidencias/`. Registra tus resultados y el commit del código probado en `evidencias.md`. Entrega `Padilla_Gianfranco_Actividad07_Caso05.zip` y el enlace Git.
+Los pasos, los resultados y el commit del código probado están en [evidencias.md](evidencias.md). Las capturas y los archivos de comprobación están en `pruebas/evidencias/`. Entrega `Padilla_Gianfranco_Actividad07_Caso05.zip` y el enlace Git.
